@@ -12,7 +12,9 @@
 | `ping_pong_pair` | at least 3 trades, same pair and asset, span `<= 7200` |
 | `tight_cycle` | at least 4 sales, span `<= 7200`, price range under 2%, and not already all flagged |
 
-These are soft heuristics. Not a legal finding. Market makers can look the same.
+A sale can match a self-trade and a round-trip and still leave the volume once. [FLAGGED-ONCE.md](FLAGGED-ONCE.md).
+
+These are soft heuristics.These are soft heuristics. Not a legal finding. Market makers can look the same.
 
 The course is [EDUCATION.md](./EDUCATION.md). Policy is [POLICY.md](./POLICY.md).
 

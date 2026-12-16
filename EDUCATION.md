@@ -69,7 +69,9 @@ AtomicMarket v2.0.0 says a sale, auction, or buy offer is exactly one asset, and
 
 Native NFT backing stays deprecated. A wash flag is not a holder airdrop and not a `backed_tokens` balance. Snapshot math, if you need it, is `equalSplit` / `duePayout` in `wax-nft-backed-token-unlock-visualizer`.
 
-### What this course will not teach
+#A sale can match two flags and still be removed once. [FLAGGED-ONCE.md](FLAGGED-ONCE.md).
+
+## What this course will not teach
 
 - That a flag is market manipulation, or that a clean list is innocent
 - A live AtomicMarket page (`fetchRecentSales` was not called)
